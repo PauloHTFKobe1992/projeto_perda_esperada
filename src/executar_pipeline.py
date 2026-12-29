@@ -56,3 +56,4 @@ print("8/8 - Executando regressão do CCF e gerando nova tabela Ouro...")
 subprocess.run([sys.executable, "src/04b_regressao_ccf_ouro.py"], check=True)
 
 print("\nPipeline completo (Base + CCF) executado com sucesso!")
+# linha de testes para ver no git a mudanca
