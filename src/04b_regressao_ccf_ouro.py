@@ -76,3 +76,4 @@ con.execute("""
 
 print("\nTabela ouro.fato_perda_esperada_ccf criada com sucesso!")
 con.close()
+# teste para aprovacao de PR no git
