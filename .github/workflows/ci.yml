@@ -18,3 +18,4 @@ jobs:
 
       - name: Verifica sintaxe de todos os scripts Python
         run: python -m compileall src/
+        # novo teste da branch feature
