@@ -1,0 +1,13 @@
+# Banco de dados local (Lakehouse)
+*.duckdb
+*.duckdb.wal
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Segredos / variáveis de ambiente (regra de ouro)
+.env
+
+# Dados simulados gerados localmente (opcional: remova se quiser subir os CSVs/JSON)
+dados_origem/

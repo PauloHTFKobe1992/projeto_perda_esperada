@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "analista-credito": {
+      "type": "stdio",
+      "command": "C:\\Users\\T-GAMER\\AppData\\Local\\Python\\pythoncore-3.15-64\\python.exe",
+      "args": [
+        "C:\\Users\\T-GAMER\\.vscode\\projeto_perda_esperada\\src\\mcp_credito.py"
+      ]
+    }
+  }
+}
