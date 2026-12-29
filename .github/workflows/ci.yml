@@ -1,0 +1,20 @@
+name: CI - Validacao do Pipeline
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validar-python:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixa o codigo
+        uses: actions/checkout@v4
+
+      - name: Configura Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Verifica sintaxe de todos os scripts Python
+        run: python -m compileall src/
